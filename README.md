@@ -51,7 +51,7 @@ const profile = {
 <h3>📊 Security Labs & Technical Overview</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-romjun-ali-bappy-a780902a5" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:romjunalibappy@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161B22?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email"/></a>
+  <img src="./stats.svg" width="100%" alt="Security Labs and Tech Stack Stats"/>
 </p>
 
 <hr/>
@@ -59,10 +59,5 @@ const profile = {
 <h3 align="center">🤝 Let's Connect</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-romjun-ali-bappy-a780902a5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:romjunalibappy@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-161B22?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/mohammad-romjun-ali-bappy-a780902a5" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:romjunalibappy@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161B22?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email"/></a>
 </p>
