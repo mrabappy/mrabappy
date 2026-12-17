@@ -39,15 +39,8 @@ const profile = {
     <td width="50%" valign="top">
       <h4>🛠️ Tools & Tech Stack</h4>
       <p>
-        <img src="[https://img.shields.io/badge/Kali_Linux-161B22?style=flat-square&logo=kalilinux&logoColor=38BDF8](https://img.shields.io/badge/Kali_Linux-161B22?style=flat-square&logo=kalilinux&logoColor=38BDF8)" />
-        <img src="[https://img.shields.io/badge/Nmap-161B22?style=flat-square&logo=nmap&logoColor=34D399](https://img.shields.io/badge/Nmap-161B22?style=flat-square&logo=nmap&logoColor=34D399)" />
-        <img src="[https://img.shields.io/badge/Burp_Suite-161B22?style=flat-square&logo=burpsuite&logoColor=FF6633](https://img.shields.io/badge/Burp_Suite-161B22?style=flat-square&logo=burpsuite&logoColor=FF6633)" />
-        <img src="[https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=38BDF8](https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=38BDF8)" />
-        <img src="[https://img.shields.io/badge/Metasploit-161B22?style=flat-square&logo=metasploit&logoColor=38BDF8](https://img.shields.io/badge/Metasploit-161B22?style=flat-square&logo=metasploit&logoColor=38BDF8)" />
-        <img src="[https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)" />
-        <img src="[https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4)" />
-        <img src="[https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)" />
-        <img src="[https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=34D399](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=34D399)" />
+        <code>Kali Linux</code> <code>Nmap</code> <code>Burp Suite</code> <code>Wireshark</code> <code>Metasploit</code><br/><br/>
+        <code>Python</code> <code>PHP</code> <code>JavaScript</code> <code>Bash</code> <code>Linux</code> <code>Git</code>
       </p>
     </td>
   </tr>
@@ -55,9 +48,8 @@ const profile = {
 
 <hr/>
 
-<h3>📊 GitHub Stats & Metrics</h3>
+<h3>📊 Security Labs & Technical Overview</h3>
 
 <p align="center">
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api?username=mrabappy&show_icons=true&bg_color=161B22&title_color=38BDF8&text_color=E6EDF3&icon_color=34D399&border_color=30363D&hide_border=false](https://github-readme-stats.vercel.app/api?username=mrabappy&show_icons=true&bg_color=161B22&title_color=38BDF8&text_color=E6EDF3&icon_color=34D399&border_color=30363D&hide_border=false)" />
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mrabappy&layout=donut&bg_color=161B22&title_color=38BDF8&text_color=E6EDF3&border_color=30363D&hide_border=false](https://github-readme-stats.vercel.app/api/top-langs/?username=mrabappy&layout=donut&bg_color=161B22&title_color=38BDF8&text_color=E6EDF3&border_color=30363D&hide_border=false)" />
+  <img src="./stats.svg" width="100%" alt="Security Labs and Tech Stack Stats"/>
 </p>
