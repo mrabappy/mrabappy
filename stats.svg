@@ -1,0 +1,29 @@
+<svg width="1000" height="190" viewBox="0 0 1000 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="0" y="0" width="488" height="190" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5" />
+  <text x="24" y="38" fill="#38BDF8" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">SECURITY LABS &amp; PROGRESS</text>
+  <line x1="24" y1="52" x2="464" y2="52" stroke="#30363D" stroke-width="1" />
+  <circle cx="32" cy="82" r="4" fill="#34D399" />
+  <text x="48" y="87" fill="#E6EDF3" font-family="Consolas, monospace" font-size="14">Focus: Web App Pentesting &amp; OSINT</text>
+  <circle cx="32" cy="114" r="4" fill="#38BDF8" />
+  <text x="48" y="119" fill="#E6EDF3" font-family="Consolas, monospace" font-size="14">Training: Arena Web Security</text>
+  <circle cx="32" cy="146" r="4" fill="#34D399" />
+  <text x="48" y="151" fill="#E6EDF3" font-family="Consolas, monospace" font-size="14">Status: Active Bug Bounty &amp; Labs</text>
+
+  
+  <rect x="512" y="0" width="488" height="190" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5" />
+  <text x="536" y="38" fill="#38BDF8" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">CORE TECHNICAL STACK</text>
+  <line x1="536" y1="52" x2="976" y2="52" stroke="#30363D" stroke-width="1" />
+
+  <text x="536" y="82" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">Web Security &amp; OWASP</text>
+  <rect x="740" y="71" width="220" height="12" rx="6" fill="#0D1117" />
+  <rect x="740" y="71" width="185" height="12" rx="6" fill="#38BDF8" />
+
+  <text x="536" y="114" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">OSINT &amp; Recon</text>
+  <rect x="740" y="103" width="220" height="12" rx="6" fill="#0D1117" />
+  <rect x="740" y="103" width="170" height="12" rx="6" fill="#34D399" />
+
+  <text x="536" y="146" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">Python / Bash / PHP</text>
+  <rect x="740" y="135" width="220" height="12" rx="6" fill="#0D1117" />
+  <rect x="740" y="135" width="150" height="12" rx="6" fill="#38BDF8" />
+</svg>
